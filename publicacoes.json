@@ -1,0 +1,64 @@
+{
+  "updated_at": "2026-11-30",
+  "items": [
+    {
+      "id": "aparecida-educacao-concurso-2026",
+      "topic": "Concurso da Secretaria de Educação de Aparecida: edital, vagas, requisitos, remuneração e prazo de inscrição",
+      "published_or_updated_on": "2026-11-25",
+      "url": "https://ivan419419.github.io/Pense_concurso/",
+      "status": "matéria anterior retirada da página inicial na atualização de 26/11; manter como histórico para não repetir o resumo de abertura",
+      "source_urls": [
+        "https://aparecida.go.gov.br/publicado-edital-do-concurso-da-educacao-de-aparecida-de-goiania",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO.pdf"
+      ],
+      "duplicate_keys": ["Aparecida de Goiânia", "Secretaria Municipal de Educação", "concurso 2026", "2.956 vagas", "inscrições até 09/12/2026"]
+    },
+    {
+      "id": "portugues-adverbios-2026-11-25",
+      "topic": "Português: menos/menas, meio/meia, bastante/bastantes e vírgula no adjunto adverbial deslocado",
+      "published_or_updated_on": "2026-11-25",
+      "url": "https://ivan419419.github.io/Pense_concurso/adverbios-concursos.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/adjunto-adverbial-deslocado",
+        "https://www.academia.org.br/artigos/vamos-falar-serio",
+        "https://www.curso-objetivo.br/vestibular/bom-portugues/temos-menas-razoes-ou-menos-razoes-de-estar-felizes.aspx",
+        "https://brasilescola.uol.com.br/gramatica/bastante-ou-bastantes.htm"
+      ],
+      "duplicate_keys": ["menos ou menas", "meio ou meia", "bastante ou bastantes", "adjunto adverbial deslocado", "vírgula"]
+    },
+    {
+      "id": "rotina-revisao-concursos-2026-11-26",
+      "topic": "Estratégia de estudo: rotina curta de revisão, estudo ativo e análise de erros",
+      "published_or_updated_on": "2026-11-26",
+      "url": "https://ivan419419.github.io/Pense_concurso/estudo-concursos.html",
+      "source_urls": [],
+      "duplicate_keys": ["rotina de estudo", "estudo ativo", "blocos curtos", "revisão para concursos"]
+    },
+    {
+      "id": "inss-situacao-oficial-2026-11-25",
+      "topic": "INSS: sem inscrições abertas e sem autorização oficial para novo concurso; alerta contra golpes",
+      "published_or_updated_on": "2026-11-25",
+      "url": "https://ivan419419.github.io/Pense_concurso/inss2026.html",
+      "source_urls": [
+        "https://www.gov.br/inss/pt-br/assuntos/noticias/atencao-nao-ha-inscricoes-abertas-para-concurso-do-inss-cuidado-com-golpes",
+        "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/edital/2026"
+      ],
+      "duplicate_keys": ["INSS 2026", "novo concurso INSS", "inscrições abertas INSS", "golpes de falsa inscrição"]
+    },
+    {
+      "id": "aparecida-isencao-resultado-final-2026-11-30",
+      "topic": "Atualização do concurso da Educação de Aparecida: resultado final dos pedidos de isenção da taxa publicado em 25/11",
+      "published_or_updated_on": "2026-11-30",
+      "url": "https://ivan419419.github.io/Pense_concurso/aparecida-isencao-2026.html",
+      "follow_up_of": "aparecida-educacao-concurso-2026",
+      "source_urls": [
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/10-comunicados/172-resultado-final-da-solicita%C3%A7%C3%A3o-de-isen%C3%A7%C3%A3o-do-pagamento-da-taxa-de-inscri%C3%A7%C3%A3o.html",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/anexos/2026_11_25_resultado_final_isencao_prefeitura_aparecida_de_goiania.pdf",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
+        "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO.pdf"
+      ],
+      "duplicate_keys": ["Aparecida de Goiânia", "concurso Educação", "resultado final isenção", "taxa de inscrição", "cronograma inscrição 2026"]
+    }
+  ]
+}
