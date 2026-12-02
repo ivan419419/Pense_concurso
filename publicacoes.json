@@ -12,7 +12,13 @@
         "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
         "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO.pdf"
       ],
-      "duplicate_keys": ["Aparecida de Goiânia", "Secretaria Municipal de Educação", "concurso 2026", "2.956 vagas", "inscrições até 09/12/2026"]
+      "duplicate_keys": [
+        "Aparecida de Goiânia",
+        "Secretaria Municipal de Educação",
+        "concurso 2026",
+        "2.956 vagas",
+        "inscrições até 09/12/2026"
+      ]
     },
     {
       "id": "portugues-adverbios-2026-11-25",
@@ -25,7 +31,13 @@
         "https://www.curso-objetivo.br/vestibular/bom-portugues/temos-menas-razoes-ou-menos-razoes-de-estar-felizes.aspx",
         "https://brasilescola.uol.com.br/gramatica/bastante-ou-bastantes.htm"
       ],
-      "duplicate_keys": ["menos ou menas", "meio ou meia", "bastante ou bastantes", "adjunto adverbial deslocado", "vírgula"]
+      "duplicate_keys": [
+        "menos ou menas",
+        "meio ou meia",
+        "bastante ou bastantes",
+        "adjunto adverbial deslocado",
+        "vírgula"
+      ]
     },
     {
       "id": "rotina-revisao-concursos-2026-11-26",
@@ -33,7 +45,12 @@
       "published_or_updated_on": "2026-11-26",
       "url": "https://ivan419419.github.io/Pense_concurso/estudo-concursos.html",
       "source_urls": [],
-      "duplicate_keys": ["rotina de estudo", "estudo ativo", "blocos curtos", "revisão para concursos"]
+      "duplicate_keys": [
+        "rotina de estudo",
+        "estudo ativo",
+        "blocos curtos",
+        "revisão para concursos"
+      ]
     },
     {
       "id": "inss-situacao-oficial-2026-11-25",
@@ -44,7 +61,12 @@
         "https://www.gov.br/inss/pt-br/assuntos/noticias/atencao-nao-ha-inscricoes-abertas-para-concurso-do-inss-cuidado-com-golpes",
         "https://www.gov.br/inss/pt-br/centrais-de-conteudo/legislacao/edital/2026"
       ],
-      "duplicate_keys": ["INSS 2026", "novo concurso INSS", "inscrições abertas INSS", "golpes de falsa inscrição"]
+      "duplicate_keys": [
+        "INSS 2026",
+        "novo concurso INSS",
+        "inscrições abertas INSS",
+        "golpes de falsa inscrição"
+      ]
     },
     {
       "id": "aparecida-isencao-resultado-final-2026-11-30",
@@ -58,7 +80,13 @@
         "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/",
         "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO.pdf"
       ],
-      "duplicate_keys": ["Aparecida de Goiânia", "concurso Educação", "resultado final isenção", "taxa de inscrição", "cronograma inscrição 2026"]
+      "duplicate_keys": [
+        "Aparecida de Goiânia",
+        "concurso Educação",
+        "resultado final isenção",
+        "taxa de inscrição",
+        "cronograma inscrição 2026"
+      ]
     },
     {
       "id": "pge-go-estagio-graduacao-xvii-2026-12-02",
@@ -69,7 +97,39 @@
         "https://goias.gov.br/procuradoria/wp-content/uploads/sites/41/2026/11/Edital_Graduacao_13.11.2026_revisado_1_.pdf",
         "https://goias.gov.br/procuradoria/"
       ],
-      "duplicate_keys": ["PGE-GO estágio Direito", "XVII Programa de Estágio de Graduação", "Edital 01/2026 PGE CEJUR", "lista preliminar inscrições 02/12/2026", "cronograma PGE-GO dezembro 2026"]
+      "duplicate_keys": [
+        "PGE-GO estágio Direito",
+        "XVII Programa de Estágio de Graduação",
+        "Edital 01/2026 PGE CEJUR",
+        "lista preliminar inscrições 02/12/2026",
+        "cronograma PGE-GO dezembro 2026"
+      ]
+    },
+    {
+      "id": "portugues-haver-existir-2026-12-02-19h",
+      "topic": "Concordância: haver no sentido de existir e o verbo existir",
+      "published_or_updated_on": "2026-12-02",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal"
+      ],
+      "duplicate_keys": [
+        "haver ou existir",
+        "concordância verbal de haver",
+        "havia ou haviam",
+        "há várias questões",
+        "existem várias questões"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "visible_updated_at": "2026-12-02T19:02:00-03:00",
+        "consulted_at": "2026-12-02T19:02:00-03:00",
+        "selection": null,
+        "reason": "Nenhum tema das tendências observadas foi usado: não havia ligação natural suficiente com a pauta de concordância. Dica escolhida pelo planejamento editorial, sem atribuição ao Google Trends.",
+        "educational_link": null
+      },
+      "url": "https://ivan419419.github.io/Pense_concurso/haver-ou-existir-concordancia.html"
     }
   ]
 }
