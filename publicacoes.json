@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "items": [
     {
       "id": "aparecida-educacao-concurso-2026",
@@ -59,6 +59,17 @@
         "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/sistema/arquivos/editais/Edital_Consolidado_Concurso_P%C3%BAblico_da_Secretaria_de_Educa%C3%A7%C3%A3o_da_Prefeitura_Municipal_de_Aparecida_de_Goi%C3%A2nia-GO.pdf"
       ],
       "duplicate_keys": ["Aparecida de Goiânia", "concurso Educação", "resultado final isenção", "taxa de inscrição", "cronograma inscrição 2026"]
+    },
+    {
+      "id": "pge-go-estagio-graduacao-xvii-2026-12-02",
+      "topic": "PGE-GO: XVII processo seletivo de estágio de graduação em Direito; inscrições encerradas e cronograma provável de etapas",
+      "published_or_updated_on": "2026-12-02",
+      "url": "https://ivan419419.github.io/Pense_concurso/estagio-pge-go-2026.html",
+      "source_urls": [
+        "https://goias.gov.br/procuradoria/wp-content/uploads/sites/41/2026/11/Edital_Graduacao_13.11.2026_revisado_1_.pdf",
+        "https://goias.gov.br/procuradoria/"
+      ],
+      "duplicate_keys": ["PGE-GO estágio Direito", "XVII Programa de Estágio de Graduação", "Edital 01/2026 PGE CEJUR", "lista preliminar inscrições 02/12/2026", "cronograma PGE-GO dezembro 2026"]
     }
   ]
 }
