@@ -156,6 +156,33 @@
         "reason": "Entre as tendências observadas na página, nenhuma foi utilizada por não haver conexão natural com esta pauta de acento diferencial. Dica escolhida pelo planejamento editorial.",
         "educational_link": null
       }
+    },
+    {
+      "id": "portugues-onde-aonde-2026-12-03-19h",
+      "topic": "Onde ou aonde: lugar, destino e regência verbal",
+      "published_or_updated_on": "2026-12-03",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/onde-ou-aonde-regencia.html",
+      "source_urls": [
+        "https://novaescola.org.br/conteudo/311/como-saber-quando-e-correto-usar-onde-e-aonde",
+        "https://ciberduvidas.iscte-iul.pt/artigos/6203"
+      ],
+      "duplicate_keys": [
+        "onde ou aonde",
+        "aonde ou onde",
+        "regência onde aonde",
+        "aonde destino"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-03T19:02:00-03:00",
+        "consulted_at": "2026-12-03T19:02:25-03:00",
+        "selection": null,
+        "reason": "Nenhuma das tendências examinadas foi utilizada: não havia ligação natural com a pauta de regência. Dica escolhida pelo planejamento editorial.",
+        "educational_link": null
+      }
     }
   ]
 }
