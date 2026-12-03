@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "items": [
     {
       "id": "aparecida-educacao-concurso-2026",
@@ -130,6 +130,32 @@
         "educational_link": null
       },
       "url": "https://ivan419419.github.io/Pense_concurso/haver-ou-existir-concordancia.html"
+    },
+    {
+      "id": "portugues-pode-pode-acento-2026-12-03-08h",
+      "topic": "Pode ou pôde: acento diferencial e tempo verbal",
+      "published_or_updated_on": "2026-12-03",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/pode-ou-pode-acento-diferencial.html",
+      "source_urls": [
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/acentuacao"
+      ],
+      "duplicate_keys": [
+        "pode ou pôde",
+        "pôde ou pode",
+        "pode presente pôde passado",
+        "acento diferencial de pôde"
+      ],
+      "google_trends": {
+        "source": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil",
+        "period": "Últimas 24 horas",
+        "visible_updated_at": "2026-12-03T08:02:00-03:00",
+        "consulted_at": "2026-12-03T08:02:38-03:00",
+        "selection": null,
+        "reason": "Entre as tendências observadas na página, nenhuma foi utilizada por não haver conexão natural com esta pauta de acento diferencial. Dica escolhida pelo planejamento editorial.",
+        "educational_link": null
+      }
     }
   ]
 }
