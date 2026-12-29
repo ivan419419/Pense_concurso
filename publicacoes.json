@@ -2,6 +2,72 @@
   "updated_at": "2026-12-29",
   "items": [
     {
+      "id": "portugues-fazer-tempo-decorrido-pense-2026-12-29-19h",
+      "topic": "Concordância do verbo fazer ao indicar tempo decorrido: faz dois anos, vai fazer dois anos, em contraste com o uso pessoal os candidatos fazem exercícios",
+      "title": "Faz dois anos ou fazem dois anos? O tempo pede singular — Pense Concurso",
+      "published_or_updated_on": "2026-12-29",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/faz-tempo-decorrido-concordancia-concursos.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/fazer-para-exprimir-o-estado-do-tempo/22335",
+        "https://educacao.uol.com.br/noticias/2026/09/29/faz-ou-fazem-duas-horas-veja-quando-usar-cada-forma.ghtm"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — Fazer para exprimir o estado do tempo",
+          "publication_date": "não indicada no material informado",
+          "checked_at": "2026-12-29T19:05:55-03:00",
+          "supports": "Fazer usado para exprimir tempo decorrido é impessoal e se emprega na terceira pessoa do singular."
+        },
+        {
+          "title": "Educação UOL — Faz ou fazem duas horas? Veja quando usar cada forma",
+          "publication_date": "29 de setembro de 2026",
+          "checked_at": "2026-12-29T19:05:56-03:00",
+          "supports": "A forma singular faz é usada quando fazer indica tempo decorrido, ainda que o complemento temporal esteja no plural."
+        }
+      ],
+      "duplicate_keys": [
+        "fazer impessoal indicando tempo decorrido",
+        "faz dois anos no singular",
+        "vai fazer dois anos com auxiliar no singular",
+        "os candidatos fazem exercícios concordância com sujeito plural"
+      ],
+      "editorial_note": "Dica original para concursos, com exemplos de edital, contraste entre uso impessoal e pessoal, e exercício comentado. As tendências consultadas não tinham afinidade espontânea com a pauta gramatical; não houve vínculo forçado.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Terça-feira às 19h: a checagem de oportunidades em Goiás ocorre às 08h de segunda, quarta e sexta."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (interface exibiu Brasil)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-29 19:06 (horário local da interface)",
+        "page_checked_at": "2026-12-29T19:06:16-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "everton x city",
+          "spurs x brighton",
+          "influenciador",
+          "tempestade geomagnética",
+          "renda familiar",
+          "aposentadoria"
+        ],
+        "page_snapshot_summary": "Página principal recarregada em Brasil, últimas 24 horas, ordenação por relevância, em 29/12/2026 às 19:06. Foram consultados, entre outros, everton x city, spurs x brighton, influenciador, tempestade geomagnética, renda familiar e aposentadoria.",
+        "rss_checked_at": "2026-12-29T19:05-03:00",
+        "rss_latest_pubdate": "2026-12-09 10:00 BRT",
+        "rss_fresh_within_24h": false,
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "Nenhum dos termos observados apresentava afinidade espontânea com concordância do verbo fazer indicando tempo decorrido. A pauta foi mantida pelo valor gramatical para concursos, sem associação artificial a tendências.",
+        "rss_use_note": "O RSS estava obsoleto: o item mais recente era de 09/12/2026 às 10:00 BRT. Não foi usado como retrato de tendências atuais."
+      }
+    },
+    {
       "id": "portugues-por-por-pense-2026-12-29-08h",
       "topic": "Acento diferencial em pôr (verbo no infinitivo, com circunflexo) e por (preposição, sem acento), com teste de substituição por colocar e exemplos de edital",
       "title": "Pôr ou por? O acento mostra se é verbo ou preposição — Pense Concurso",
