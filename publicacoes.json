@@ -2,6 +2,64 @@
   "updated_at": "2026-12-30",
   "items": [
     {
+      "id": "portugues-descricao-discricao-pense-2026-12-30",
+      "topic": "Distinção entre descrição, com e, como exposição ou detalhamento relacionado a descrever, e discrição, com i, como reserva, prudência e qualidade de discreto",
+      "title": "Descrição ou discrição? O sentido muda a grafia — Pense Concurso",
+      "published_or_updated_on": "2026-12-30",
+      "url": "https://ivan419419.github.io/Pense_concurso/descricao-ou-discricao-concursos.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/descricaodiscricao/2882",
+        "https://www.dicio.com.br/descricao-ou-discricao/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — Descrição/discrição",
+          "publication_date": "não indicada na referência fornecida",
+          "supports": "Distingue descrição, associada ao ato de descrever, de discrição, relacionada a ser discreto e agir com reserva."
+        },
+        {
+          "title": "Dicio — Descrição ou discrição",
+          "publication_date": "não indicada no artigo consultado",
+          "supports": "Registra descrição como exposição ou detalhamento e discrição como reserva, prudência ou qualidade de discreto."
+        }
+      ],
+      "duplicate_keys": [
+        "descrição com e exposição ou detalhamento",
+        "descrição relacionada ao verbo descrever",
+        "discrição com i reserva e prudência",
+        "discrição como qualidade de discreto"
+      ],
+      "editorial_note": "Matéria original para concursos, sem duplicação no catálogo consultado. Traz exemplos próprios em edital, questão e aviso, além de exercício respondido. A pauta foi escolhida por seu valor didático, independentemente do Google Trends; não repete a dica de Ano-Novo publicada às 08h. As tendências não são usadas para confirmar fatos nem para justificar artificialmente a escolha.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: esta rodada é de quarta-feira às 19h; a janela de checagem de oportunidades em Goiás é quarta-feira às 08h. Nenhuma checagem de oportunidades foi feita nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-30 19:03 BRT (conforme observação fornecida pelo usuário)",
+        "page_checked_at": "2026-12-30T19:03:00-03:00",
+        "page_fresh_within_24h": true,
+        "page_terms_reviewed": [
+          "goleiro do santos",
+          "manchester united x sunderland",
+          "aston villa x liverpool",
+          "ano-novo",
+          "receita federal",
+          "defesa civil"
+        ],
+        "page_snapshot_summary": "Conforme observação do usuário nesta rodada, a página recarregada mostrava Brasil, últimas 24 horas, ordenação por relevância, em 30/12/2026 às 19:03 BRT. Foram registrados os termos revisados informados pelo usuário; eles não são tratados como confirmação de fatos.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A pauta de descrição ou discrição foi selecionada independentemente pelo valor didático. Os termos revisados não tinham afinidade natural com a distinção; ano-novo já foi tema da dica das 08h e não foi repetido. O Trends não foi usado para associar tendências aos sentidos das palavras nem como confirmação de qualquer fato.",
+        "rss_used_as_fallback": false
+      }
+    },
+    {
       "id": "portugues-ano-novo-grafia-pense-2026-12-30-08h",
       "topic": "Distinção contextual entre Ano-Novo (nome da festividade), ano-novo (ano entrante ou primeiro dia do ano) e ano novo (substantivo ano acompanhado do adjetivo novo), sem restringir o hífen à festa nem condenar universalmente a fórmula Feliz ano novo",
       "title": "Ano-Novo, ano-novo ou ano novo? O contexto decide — Pense Concurso",
