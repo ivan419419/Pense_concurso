@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "items": [
+    {
+      "id": "portugues-qualquer-quaisquer-concordancia-pense-2026-12-31-08h",
+      "topic": "Uso de qualquer no singular e quaisquer no plural; concordância com o substantivo e o verbo, incluindo qualquer um dos candidatos pode (núcleo um no singular) e quaisquer candidatos podem.",
+      "title": "Qualquer ou quaisquer? A concordância também olha para o substantivo — Pense Concurso",
+      "published_or_updated_on": "2026-12-31",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/qualquer-ou-quaisquer-concursos.html",
+      "source_urls": [
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/qualquerquaisquer/3050",
+        "https://www.dicio.com.br/plural-de-qualquer-cidadao/"
+      ],
+      "source_details": [
+        {
+          "title": "Ciberdúvidas — “Qualquer/quaisquer”",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2026-12-31T08:06:58-03:00",
+          "supports": "“Qualquer um dos três equipamentos” está correto porque qualquer concorda com um; se fossem dois, a forma plural é quaisquer. A resposta também exemplifica quaisquer pessoas e quaisquer dois elementos."
+        },
+        {
+          "title": "Dicio — “Plural de qualquer cidadão”",
+          "publication_date": "não indicada no artigo consultado",
+          "checked_at": "2026-12-31T08:07:01-03:00",
+          "supports": "O plural é quaisquer cidadãos: qualquer passa a quaisquer e o substantivo também vai ao plural. Formas como qualqueres, quaisqueres e “quaisquer cidadão” são inadequadas."
+        }
+      ],
+      "duplicate_keys": [
+        "plural de qualquer: quaisquer",
+        "qualquer concorda com um em qualquer um dos candidatos",
+        "quaisquer candidatos com substantivo no plural",
+        "quaisquer cidadãos com substantivo também no plural",
+        "qualquer candidato pode versus quaisquer candidatos podem",
+        "formas não padrão qualqueres e quaisqueres"
+      ],
+      "editorial_note": "Artigo original em português brasileiro, com foco em concordância para provas e editais, exemplos próprios, contraste entre qualquer candidato pode e quaisquer candidatos podem, nuance de qualquer um dos candidatos pode e exercício com gabarito comentado. A pauta foi escolhida pelo plano editorial, independentemente do Google Trends. Histórico completo conferido: não havia artigo sobre qualquer/quaisquer. Nesta quinta-feira não houve checagem de vagas; essa frente é verificada às 08h de segunda, quarta e sexta.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável: quinta-feira não é janela de checagem de oportunidades. As oportunidades são verificadas às 08h de segunda, quarta e sexta; nenhuma checagem foi feita nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR; página mostrava Brasil)",
+        "period": "Past 24 hours (últimas 24 horas)",
+        "sort_order": "Relevance (relevância)",
+        "page_last_updated_visible": "Dec 8, 2026 9:18 AM (horário local indicado pela UI)",
+        "page_checked_at": "2026-12-31T08:05:40-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "A página foi consultada com Brasil, Past 24 hours e ordenação por relevância, mas o rótulo de atualização visível era Dec 8, 2026 9:18 AM (horário local da UI). O RSS também estava obsoleto: seu item mais recente era de 09/12/2026 às 10:00 BRT. Ambos os feeds estavam fora das últimas 24 horas; não se tratam termos exibidos como tendências atuais.",
+        "rss_checked_at": "2026-12-31T08:05:54-03:00",
+        "rss_latest_pubdate": "Wed, 9 Dec 2026 05:00:00 -0800 (2026-12-09 10:00 BRT)",
+        "rss_fresh_within_24h": false,
+        "rss_terms_reviewed": [],
+        "rss_used_as_fallback": false,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página e o RSS estavam desatualizados; nenhum termo foi tratado como atual ou usado para escolher a pauta. A pauta foi definida independentemente pelo plano editorial.",
+        "rss_use_note": "O item mais recente do RSS era de 09/12/2026 às 10:00 BRT, fora das últimas 24 horas; não foi usado como alternativa/fallback."
+      }
+    },
     {
       "id": "portugues-descricao-discricao-pense-2026-12-30",
       "topic": "Distinção entre descrição, com e, como exposição ou detalhamento relacionado a descrever, e discrição, com i, como reserva, prudência e qualidade de discreto",
