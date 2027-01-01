@@ -2,6 +2,77 @@
   "updated_at": "2027-01-01",
   "items": [
     {
+      "id": "portugues-tem-ou-tem-pense-2027-01-01-19h",
+      "topic": "Verbo ter no presente do indicativo, 3ª pessoa: tem sem circunflexo com sujeito singular e têm com circunflexo com sujeito plural; atenção ao núcleo do sujeito e ao padrão em mantém/mantêm e contém/contêm.",
+      "title": "Tem ou têm? O sujeito indica a forma — Pense Concurso",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "19:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/tem-ou-tem-concursos.html",
+      "source_urls": [
+        "https://brasilescola.uol.com.br/gramatica/tem-tem.htm",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/tem-e-vem/3803",
+        "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/contem-outra-vez/14771"
+      ],
+      "source_details": [
+        {
+          "title": "Brasil Escola — “Tem ou têm?”",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Tem é a forma da 3ª pessoa do singular do presente do indicativo e têm é a forma plural; o circunflexo também distingue formas como mantém/mantêm e contém/contêm."
+        },
+        {
+          "title": "Ciberdúvidas/ISCTE — “Tem e vêm”",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Confirma tem/vem no singular e têm/vêm no plural."
+        },
+        {
+          "title": "Ciberdúvidas/ISCTE — “Contém outra vez”",
+          "publication_date": "não indicada na resposta consultada",
+          "checked_at": "2027-01-01T19:03:00-03:00",
+          "supports": "Explica o circunflexo em têm e registra que a distinção também é válida no português do Brasil."
+        }
+      ],
+      "duplicate_keys": [
+        "tem singular e têm plural do verbo ter",
+        "acentuação diferencial em tem/têm",
+        "concordância de ter com o núcleo do sujeito",
+        "mantém/mantêm e contém/contêm seguem o contraste singular/plural"
+      ],
+      "editorial_note": "Artigo original para preparação de concursos, com exemplos próprios sobre sujeito simples e núcleo do sujeito, contraste com formas derivadas e exercício comentado. Busca completa no histórico de publicações e nos arquivos HTML do site não encontrou pauta anterior sobre tem/têm; menções incidentais do verbo ter não tratavam dessa distinção. A dica das 08h de hoje, sobre usos dos dois-pontos, não é repetida. A pauta veio do planejamento editorial; não há afinidade natural com os termos atuais observados no RSS do Trends, portanto nenhum termo foi associado artificialmente.",
+      "opportunity_update": {
+        "checked": false,
+        "published": false,
+        "reason": "Não aplicável nesta rodada de sexta-feira às 19h. A checagem de oportunidades em Goiás ocorre às segundas, quartas e sextas-feiras às 08h; não foi realizada nesta rodada."
+      },
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-08 09:18 (data visível obsoleta)",
+        "page_checked_at": "2027-01-01T19:03:00-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "Painel do Brasil, período de 24 horas e ordenação por relevância; o horário visível de atualização era 08/12/2026 às 09:18, portanto os termos da página foram considerados obsoletos.",
+        "rss_checked_at": "2027-01-01T19:03:00-03:00",
+        "rss_latest_item_published_at": "2027-01-01T18:40:00-03:00",
+        "rss_latest_item_time_note": "O item mais recente estava marcado às 13:40 -0800, equivalente a 18:40 BRT; esse é o horário do item, não da consulta. O RSS foi consultado às 19:03 BRT com cache-busting.",
+        "rss_fresh_within_24h": true,
+        "rss_used_as_fallback": true,
+        "rss_snapshot_summary": "O RSS brasileiro atualizado foi usado como alternativa ao painel desatualizado para avaliar a janela atual; os termos observados não tinham afinidade natural com a pauta gramatical.",
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "A página principal estava desatualizada; o RSS foi consultado com cache-busting e seu item mais recente, publicado às 18:40 BRT, estava dentro das últimas 24 horas. Os termos atuais observados não tinham relação natural com tem/têm; nenhum termo foi associado à dica, escolhida pelo planejamento editorial."
+      },
+      "related_publication_urls": [
+        "https://dicaclara.com.br/tem-ou-tem-dica-clara.html"
+      ]
+    },
+    {
       "id": "portugues-dois-pontos-usos-pense-2027-01-01-08h",
       "topic": "Dois-pontos em exemplos hipotéticos de concursos: enumeração, explicação/esclarecimento, consequência e fala/citação direta; quatro usos apresentados sem limitar a eles as possibilidades do sinal",
       "title": "Dois-pontos: quatro maneiras de organizar a informação — Pense Concurso",
