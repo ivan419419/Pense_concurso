@@ -1,6 +1,135 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "items": [
+    {
+      "id": "portugues-dois-pontos-usos-pense-2027-01-01-08h",
+      "topic": "Dois-pontos em exemplos hipotéticos de concursos: enumeração, explicação/esclarecimento, consequência e fala/citação direta; quatro usos apresentados sem limitar a eles as possibilidades do sinal",
+      "title": "Dois-pontos: quatro maneiras de organizar a informação — Pense Concurso",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/dois-pontos-usos-concursos.html",
+      "source_urls": [
+        "https://portaldalegislacao.presidencia.gov.br/assets/docs/manual-de-redacao.pdf",
+        "https://www12.senado.leg.br/manualdecomunicacao/estilos/maiuscula"
+      ],
+      "source_details": [
+        {
+          "title": "Presidência da República — Manual de Redação da Presidência da República, 3ª edição, seção 11.9.3, p. 80",
+          "publication_date": "2018 (3ª edição, revista, atualizada e ampliada)",
+          "checked_at": "2027-01-01T08:17:00-03:00",
+          "supports": "A seção 11.9.3 trata dos dois-pontos e apresenta usos como enumeração, explicação/esclarecimento, consequência e introdução de fala/citação direta."
+        },
+        {
+          "title": "Senado Federal — Manual de Comunicação: Maiúscula",
+          "publication_date": "não indicada na página consultada",
+          "checked_at": "2027-01-01T08:17:00-03:00",
+          "supports": "Orienta o emprego de inicial maiúscula em citação que vem depois de dois-pontos."
+        }
+      ],
+      "duplicate_keys": [
+        "dois-pontos em enumeração para concursos",
+        "dois-pontos em explicação ou esclarecimento",
+        "dois-pontos para apresentar consequência",
+        "dois-pontos antes de fala ou citação direta",
+        "quatro usos dos dois-pontos sem afirmar que são exaustivos"
+      ],
+      "editorial_note": "Dica original com redação e exemplos hipotéticos próprios. Busca no catálogo e nos históricos disponíveis dos dois sites não encontrou publicação anterior sobre dois-pontos. A matéria difere da pauta já existente sobre ponto e vírgula em listas: aquele sinal organiza itens e orações com vírgulas internas; esta explica funções dos dois-pontos em relações distintas. O texto não afirma que a vírgula jamais apareça antes de dois-pontos, não restringe a pontuação a quatro usos e não menciona tendências.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Nesta mesma rodada foi publicada a oportunidade oficial de Luziânia, Edital SMEL 106/2026, já registrada em item próprio neste log.",
+        "url": "https://ivan419419.github.io/Pense_concurso/selecao-luziania-auxiliar-educacao-edital-106-2026.html",
+        "weekly_opportunity_count_before_publication": 2,
+        "weekly_opportunities_after_publication": 3,
+        "weekly_opportunity_limit": 3,
+        "weekly_limit_reached": true,
+        "duplicate_found": false
+      },
+      "related_publication_urls": [
+        "https://ivan419419.github.io/Pense_concurso/selecao-luziania-auxiliar-educacao-edital-106-2026.html"
+      ],
+      "google_trends": {
+        "page_url": "https://trends.google.com/trending?geo=BR",
+        "rss_url": "https://trends.google.com/trending/rss?geo=BR",
+        "region": "Brasil (geo=BR)",
+        "period": "Últimas 24 horas",
+        "sort_order": "Relevância",
+        "page_last_updated_visible": "2026-12-08 09:18 (data visível obsoleta)",
+        "page_checked_at": "2027-01-01T08:04:44-03:00",
+        "page_fresh_within_24h": false,
+        "page_terms_reviewed": [],
+        "page_terms_displayed_but_stale": [],
+        "page_snapshot_summary": "Painel Brasil, 24 horas, ordenado por relevância, consultado em 01/01/2027 às 08:04:44 BRT; a data de atualização visível era 08/12/2026 às 09:18 e foi considerada obsoleta.",
+        "rss_checked_at": "2027-01-01T08:05:00-03:00",
+        "rss_latest_item_published_at": "2027-01-01T07:40:00-03:00",
+        "rss_latest_item_time_note": "07:40 BRT é o horário de publicação do item mais recente do feed, não o horário da consulta; o RSS foi consultado às 08:05 BRT com cache-busting.",
+        "rss_fresh_within_24h": true,
+        "rss_used_as_fallback": true,
+        "selection": null,
+        "used": false,
+        "educational_link": null,
+        "reason": "O painel principal estava desatualizado. O RSS foi consultado com cache-busting e o item mais recente, publicado às 07:40 BRT, estava atualizado no momento da consulta às 08:05. Não houve afinidade natural entre os termos observados e a dica de dois-pontos; nenhum termo foi associado à pauta."
+      }
+    },
+    {
+      "id": "oportunidade-luziania-auxiliar-educacao-merendeiro-edital-106-2026-pense-2027-01-01-08h",
+      "topic": "Luziânia-GO — Edital SMEL 106/2026, contratação temporária de Auxiliar em Educação (Merendeiro): 10 vagas imediatas, cadastro reserva 300, Ensino Fundamental completo, 30h, R$ 2.100; inscrição gratuita online de 4 a 6/1/2027; avaliação por títulos e experiência.",
+      "title": "Luziânia abre seleção temporária para Auxiliar em Educação (Merendeiro) — Pense Concurso",
+      "published_or_updated_on": "2027-01-01",
+      "publication_slot": "08:00 America/Sao_Paulo",
+      "url": "https://ivan419419.github.io/Pense_concurso/selecao-luziania-auxiliar-educacao-edital-106-2026.html",
+      "source_urls": [
+        "https://educacao.luziania.go.gov.br/editais-nos-102-103-105-e-106-2026-processo-seletivo-simplificado-para-contratacao-temporaria-smel/",
+        "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-106-2026-AUXILIAR-EM-EDUCACAO.pdf",
+        "https://processoseletivo.educacao.luziania.go.gov.br/"
+      ],
+      "source_details": [
+        {
+          "title": "Secretaria Municipal de Educação de Luziânia — Edital nº 106/2026 (PDF oficial)",
+          "publication_date": "29 de dezembro de 2026 (publicação indicada no Anexo II); documento assinado digitalmente em 18 de dezembro de 2026",
+          "checked_at": "2027-01-01T08:10:00-03:00",
+          "supports": "PDF oficial copiado para /workspace/edital-106-2026-luziania.pdf e verificado por extração de texto: Auxiliar em Educação (Merendeiro), 10 vagas imediatas e cadastro reserva de 300, Ensino Fundamental completo, 30h e R$ 2.100,00; inscrição gratuita de 4 a 6/1; envio de documentos legíveis; etapa única eliminatória/classificatória por títulos e experiência; nota de corte 2; 1 ponto por ano de experiência na função até 9 e 1 ponto por Ensino Médio; cronograma de 7 a 16/1."
+        },
+        {
+          "title": "Secretaria Municipal de Educação de Luziânia — página oficial dos Editais 102, 103, 105 e 106/2026",
+          "publication_date": "página consultada em 01/01/2027",
+          "checked_at": "2027-01-01T08:11:35-03:00",
+          "supports": "URL oficial de índice registrada para acompanhar o edital e eventuais atualizações; a ferramenta de extração não retornou conteúdo de página nesta checagem, por isso os dados factuais foram conferidos no PDF oficial."
+        },
+        {
+          "title": "Sistema oficial de inscrição da Secretaria Municipal de Educação de Luziânia",
+          "publication_date": "consultado em 01/01/2027",
+          "checked_at": "2027-01-01T08:11:35-03:00",
+          "supports": "Endereço oficial informado no edital para preencher o formulário e anexar documentação; incluído no artigo como canal de inscrição."
+        }
+      ],
+      "duplicate_keys": [
+        "Luziânia Edital 106/2026 Auxiliar em Educação Merendeiro",
+        "10 vagas imediatas e cadastro reserva de 300 para Merendeiro em Luziânia",
+        "inscrição gratuita Luziânia 4 a 6 de janeiro de 2027",
+        "R$ 2.100 e jornada de 30 horas no Edital 106/2026"
+      ],
+      "editorial_note": "Matéria original baseada no edital oficial, distinta da seleção de Professores II do Edital 101/2026. Histórico de 63 publicações pesquisado: não encontrou matéria sobre Edital 106/2026 ou Auxiliar em Educação (Merendeiro). Distingue 10 vagas imediatas do cadastro reserva, enfatiza contratação temporária, requisitos, nota mínima e datas previstas; recomenda acompanhar retificações. Nenhuma informação foi extrapolada do Trends.",
+      "opportunity_update": {
+        "checked": true,
+        "published": true,
+        "reason": "Oportunidade oficial nova e distinta do Edital 101/2026, confirmada no PDF oficial 106/2026 copiado e verificado nesta rodada. A matéria foi publicada em 01/01/2027 às 08h.",
+        "weekly_opportunity_count_before_publication": 2,
+        "weekly_opportunities_after_publication": 3,
+        "weekly_opportunity_limit": 3,
+        "weekly_limit_reached": true,
+        "duplicate_found": false,
+        "reference_urls": [
+          "https://educacao.luziania.go.gov.br/editais-nos-102-103-105-e-106-2026-processo-seletivo-simplificado-para-contratacao-temporaria-smel/",
+          "https://educacao.luziania.go.gov.br/ipheewee/2026/12/EDITAL-106-2026-AUXILIAR-EM-EDUCACAO.pdf",
+          "https://processoseletivo.educacao.luziania.go.gov.br/"
+        ],
+        "primary_pdf_checked": true,
+        "official_index_page_text_extracted": false,
+        "note": "Texto factual conferido diretamente no PDF oficial localmente copiado; o extrator da página de índice não retornou conteúdo. Consultar o índice oficial antes de agir para verificar eventuais retificações."
+      },
+      "related_publication_urls": []
+    },
     {
       "id": "portugues-intervir-interveio-pense-2026-12-31-19h",
       "topic": "Conjugação de intervir no pretérito perfeito: eu intervim, ela interveio, eles intervieram; distinção de entrever.",
